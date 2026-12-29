@@ -2,14 +2,14 @@ import json
 from pathlib import Path
 from statistics import mean
 
-FOLDER = Path(__file__).parent / "versions" / "v2"
+FOLDER = Path(__file__).parent / "versions" / "v3"
 
-with open(FOLDER / "evaluated_results2_fast.jsonl", "r", encoding="utf-8") as file:
+with open(FOLDER / "evaluated_results3_fast.jsonl", "r", encoding="utf-8") as file:
     results = [json.loads(line) for line in file]
 
 experiment = {
-    "experiment": "experiment_v2_k1",
-    "retriever_k": 1,
+    "experiment": "experiment_v2_k2",
+    "retriever_k": 2,
     "number_of_test_cases": len(results),
 
     "metrics": {
@@ -20,7 +20,7 @@ experiment = {
     }
 }
 
-with open(FOLDER / "experiment_v2.json", "w", encoding="utf-8") as file:
+with open(FOLDER / "experiment_v3.json", "w", encoding="utf-8") as file:
     json.dump(experiment, file, indent=4)
 
-print("experiment saved to versions/v2/experiment_v2.json")
+print("experiment saved to versions/v3/experiment_v3.json")

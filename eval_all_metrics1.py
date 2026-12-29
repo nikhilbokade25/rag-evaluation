@@ -37,7 +37,6 @@ for i, result in enumerate(results,start=1):
     correctness.measure(test_case)
 
     evaluated_result = {
-
         **result,
         "answer_relevancy": answer_relevancy.score,
         "faithfulness": faithfulness.score,

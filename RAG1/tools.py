@@ -1,6 +1,6 @@
 ##this tool is what agent going to use to collect the information
 
-from indexing import vector_store
+from .indexing import vector_store
 from langchain.tools import tool
 
 

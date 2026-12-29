@@ -29,7 +29,7 @@ def ask(question) -> dict:
 
     return{
         "answer" : structured_response.answer,
-        "context" : structured_response.context
+        "context" : tl.last_retrieved_context
     }
 
 #print(ask("How many teams are there in 2026 grid?"))

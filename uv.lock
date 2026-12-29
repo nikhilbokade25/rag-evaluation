@@ -872,6 +872,7 @@ dependencies = [
     { name = "dotenv" },
     { name = "langchain" },
     { name = "langchain-openai" },
+    { name = "numpy" },
     { name = "pydantic" },
     { name = "pymupdf" },
 ]
@@ -881,6 +882,7 @@ requires-dist = [
     { name = "dotenv", specifier = ">=0.9.9" },
     { name = "langchain", specifier = ">=1.7.1" },
     { name = "langchain-openai", specifier = ">=1.8.11" },
+    { name = "numpy", specifier = ">=2.5.5" },
     { name = "pydantic", specifier = ">=2.14.4" },
     { name = "pymupdf", specifier = ">=2.3" },
 ]

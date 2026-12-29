@@ -1,0 +1,15 @@
+{"question": "How many teams and cars are on the 2026 grid?", "expected_answer": "The 2026 grid has 11 teams and 22 cars."}
+{"question": "If two drivers finish the season level on points, who ranks higher?", "expected_answer": "The driver with more race wins ranks higher."}
+{"question": "Which sessions make up a Sprint weekend, in order?", "expected_answer": "One practice session, then Sprint Qualifying, the Sprint, Qualifying and the Race."}
+{"question": "How long is Q2, and how many cars are eliminated in it?", "expected_answer": "Q2 lasts 15 minutes and 6 cars are eliminated."}
+{"question": "What happens if a team breaks the parc ferme rules?", "expected_answer": "The car must start the race from the pit lane."}
+{"question": "How is the distance of a Grand Prix determined, and which race is the exception?", "expected_answer": "A Grand Prix is the smallest number of complete laps that exceeds 305 km. Monaco is the exception, at 260 km."}
+{"question": "How many points would a driver score in total for winning the Sprint and finishing second in the Race?", "expected_answer": "26 points: 8 for winning the Sprint and 18 for finishing second in the Race, assuming full points are awarded."}
+{"question": "How much of the planned race distance must be completed for full points to be awarded?", "expected_answer": "At least 75% of the planned distance."}
+{"question": "What is the penalty for using only one type of dry tyre in a dry race that is not suspended?", "expected_answer": "The driver is disqualified, because each driver must use at least two different dry tyre types in a dry race."}
+{"question": "What colour is the sidewall of the medium tyre, and how many sets does each driver get on a standard weekend?", "expected_answer": "The medium tyre has a yellow sidewall, and each driver gets 3 sets on a standard weekend."}
+{"question": "What does a blue flag tell a driver?", "expected_answer": "It tells the driver to let a faster car lap them."}
+{"question": "How does a Virtual Safety Car differ from a Safety Car?", "expected_answer": "Under a Virtual Safety Car, no car is sent out and drivers must stay above a minimum time in each section of the track, so the gaps between them stay roughly the same. Behind a Safety Car, cars queue no more than 10 car lengths apart."}
+{"question": "How much would a driver be fined for exceeding the pit lane speed limit by 15 km/h in practice?", "expected_answer": "1,000 euros. The fine is 100 euros per km/h over the limit, which would be 1,500 euros, but it is capped at 1,000 euros."}
+{"question": "What replaced DRS in 2026, and what does it do?", "expected_answer": "Overtake Mode replaced DRS. It gives extra electrical power to a driver within one second of the car ahead."}
+{"question": "Who won the 2025 Drivers' Championship?", "expected_answer": "The PDF does not provide enough information to answer the question."}

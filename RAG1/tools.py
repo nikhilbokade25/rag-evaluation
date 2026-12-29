@@ -16,7 +16,7 @@ def collection_info(query:str) -> str:
 
         global last_retrieved_context
 
-        docs = vector_store.similarity_search(query, k=1)
+        docs = vector_store.similarity_search(query, k=2)
 
 
         # save the real retrieved chunks
